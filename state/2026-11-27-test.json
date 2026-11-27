@@ -2,5 +2,6 @@
   "buffer_post_id": "TEST",
   "sent_at": 1795775397,
   "message_id": 17,
-  "decision": null
+  "decision": "onay",
+  "decided_at": 1795775647
 }
