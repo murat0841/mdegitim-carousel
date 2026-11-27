@@ -21,6 +21,7 @@ def say(text, chat=None):
     api('sendMessage', {'chat_id': chat or CHAT, 'text': text})
 
 def save(path, obj):
+    path.parent.mkdir(exist_ok=True)
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 def setup():
