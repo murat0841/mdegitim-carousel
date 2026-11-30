@@ -1,0 +1,4 @@
+{
+  "buffer_post_id": "6b0d1426fdca5b48943bd0b7",
+  "caption": "Filtrele, seç, topla… her raporda aynı döngü mü? 🔁\n\nÇOKETOPLA ile birden fazla şarta uyan değerleri tek formülle topla:\n=ÇOKETOPLA(C2:C9; A2:A9; \"Ankara\"; B2:B9; \"Kalem\")\n\n✅ Önce toplam aralığı, sonra şart çiftleri\n✅ Ölçütü hücreden alabilirsin\n✅ Tüm aralıklar aynı boyutta olmalı\nℹ️ Excel 2007 ve sonraki sürümlerde çalışır.\n\n📌 Kaydet, filtreyle uğraşan arkadaşınla paylaş ve @mdegitim hesabını takip et.\n💬 Hangi raporda zorlanıyorsun? Yorumlara yaz.\n\n#excel #exceleğitimi #excelformülleri #çoketopla #ofisipuçları"
+}
