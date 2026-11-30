@@ -1,6 +1,7 @@
 """Telegram onay köprüsü. Anahtarlar yalnızca GitHub Secrets'tan okunur.
 posts/<ad>/post.json {"buffer_post_id": "...", "caption": "..."} -> Telegram'a gönderilir.
-Yanıt "onay" / "red" -> state/<ad>.json içine yazılır."""
+stories/<ad>/story.json {"buffer_post_id": "..."} + story.png -> hikaye olarak gönderilir.
+Yanıt "onay" / "red" -> state/<ad>.json (hikayede state/stories/<ad>.json) içine yazılır."""
 import json, os, sys, time, pathlib, requests
 
 TOKEN = os.environ.get('TELEGRAM_BOT_TOKEN', '').strip()
@@ -21,7 +22,7 @@ def say(text, chat=None):
     api('sendMessage', {'chat_id': chat or CHAT, 'text': text})
 
 def save(path, obj):
-    path.parent.mkdir(exist_ok=True)
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 def setup():
@@ -55,8 +56,24 @@ def send():
         save(st, {'buffer_post_id': info['buffer_post_id'], 'sent_at': m['date'],
                   'message_id': m['message_id'], 'decision': None})
 
+def send_stories():
+    for meta in sorted(ROOT.glob('stories/*/story.json')):
+        name = meta.parent.name
+        st = ROOT / 'state' / 'stories' / f'{name}.json'
+        if st.exists():
+            continue
+        info = json.loads(meta.read_text(encoding='utf-8'))
+        image = meta.parent / 'story.png'
+        if not image.is_file():
+            sys.exit(f'{name}: story.png bulunamadı')
+        api('sendPhoto', {'chat_id': CHAT}, {'photo': (image.name, image.read_bytes(), 'image/png')})
+        m = api('sendMessage', {'chat_id': CHAT, 'text':
+            f'👆 HİKAYE {name}\nYayın saati 21:00. 20:30\'a kadar "onay" veya "red" yazın. Onay yoksa yayınlanmaz.'})
+        save(st, {'buffer_post_id': info['buffer_post_id'], 'sent_at': m['date'],
+                  'message_id': m['message_id'], 'decision': None})
+
 def poll():
-    states = sorted(ROOT.glob('state/*.json'), key=lambda p: json.loads(p.read_text())['sent_at'])
+    states = sorted([*ROOT.glob('state/*.json'), *ROOT.glob('state/stories/*.json')], key=lambda p: json.loads(p.read_text())['sent_at'])
     if not states:
         return print('Bekleyen gönderi yok.')
     st = states[-1]                       # yalnızca en son gönderilen için karar alınır
@@ -72,7 +89,8 @@ def poll():
     if decision and (decision, at) != (s.get('decision'), s.get('decided_at')):
         s.update(decision=decision, decided_at=at)
         save(st, s)
-        say('✅ Onay alındı. 12:10 için planlanacak.' if decision == 'onay' else '⛔ Reddedildi. Yayınlanmayacak.')
+        when = '21:00' if st.parent.name == 'stories' else '12:10'
+        say(f'✅ Onay alındı. {when} için planlanacak.' if decision == 'onay' else '⛔ Reddedildi. Yayınlanmayacak.')
     print('Karar:', s.get('decision'))
 
 if __name__ == '__main__':
@@ -81,4 +99,4 @@ if __name__ == '__main__':
         sys.exit('TELEGRAM_BOT_TOKEN gizli anahtarı eksik.')
     if mode != 'setup' and not CHAT:
         sys.exit('TELEGRAM_CHAT_ID gizli anahtarı eksik.')
-    {'setup': setup, 'send': send, 'poll': poll}[mode]()
+    {'setup': setup, 'send': lambda: (send(), send_stories()), 'poll': poll}[mode]()

@@ -9,12 +9,16 @@ on:
         default: setup
   push:
     branches: [main]
-    paths: ['posts/*/post.json']
+    paths: ['posts/*/post.json', 'stories/*/story.json']
   schedule:
     # UTC. Türkiye saatiyle hafta içi 09:37 - 11:37 arası, 10 dakikada bir
     - cron: '37,47,57 6 * * 1-5'
     - cron: '7,17,27,37,47,57 7 * * 1-5'
     - cron: '7,17,27,37 8 * * 1-5'
+    # Hikaye onayı: Türkiye saatiyle 17:17 - 20:27 arası
+    - cron: '17,27,37,47,57 14 * * 1-5'
+    - cron: '7,17,27,37,47,57 15,16 * * 1-5'
+    - cron: '7,17,27 17 * * 1-5'
 permissions:
   contents: write
 concurrency:
