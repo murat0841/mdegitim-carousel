@@ -4,6 +4,7 @@
 - 2026-11-27: BENZERSİZ + SIRALA (tekrarlı listeler)
 - 2026-11-30: ÇOKETOPLA (çok şartlı toplama, ETOPLA farkı)
 - 2026-12-01: VBA ile her sayfayı ayrı PDF kaydetme (ExportAsFixedFormat döngüsü)
+- 2026-12-02: ETARİHLİ ile yaş/kıdem hesabı (yıl ve kalan ay)
 
 ## Palet kuralı (kullanıcı talimatı, kalıcı)
 Her yeni carousel önceki hiçbir paletle aynı veya benzer olmayacak. Sadece ton değiştirmek yetmez; ana renk ailesi ve vurgu renkleri farklı olmalı. Arka plan koyu kalır (kapak siyah). Üretimden önce aşağıdaki listeye bak, yeni paleti seçince buraya ekle.
@@ -13,4 +14,5 @@ Kullanılan paletler (arka plan / vurgu 1 / vurgu 2):
 - 2026-11-27 BENZERSİZ: siyah-mor / turkuaz / lavanta
 - 2026-11-30 ÇOKETOPLA: gece laciverti / turuncu / buz mavisi
 - 2026-12-01 VBA PDF: koyu bordo / limon sarısı / pembe
+- 2026-12-02 ETARİHLİ: kömür grisi / kırmızı / çelik gümüşü
 Yakın zamanda denenmemiş yönler: kömür grisi + kırmızı; koyu orman yeşili + krem; petrol mavisi + mercan; koyu kahve + bakır/altın; derin mor + fuşya; çivit mavisi + kiremit/şeftali.
