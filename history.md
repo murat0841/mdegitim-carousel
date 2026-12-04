@@ -6,6 +6,7 @@
 - 2026-12-01: VBA ile her sayfayı ayrı PDF kaydetme (ExportAsFixedFormat döngüsü)
 - 2026-12-02: ETARİHLİ ile yaş/kıdem hesabı (yıl ve kalan ay)
 - 2026-12-03: Koşullu biçimlendirmede formülle tüm satırı renklendirme (=$D2="Gecikti", VE+BUGÜN ile gecikme uyarısı)
+- 2026-12-04: Bağımlı açılır liste (şehir→ilçe, DOLAYLI + Seçimden Oluştur, boşluk için YERİNEKOY)
 
 ## Palet kuralı (kullanıcı talimatı, kalıcı)
 Her yeni carousel önceki hiçbir paletle aynı veya benzer olmayacak. Sadece ton değiştirmek yetmez; ana renk ailesi ve vurgu renkleri farklı olmalı. Arka plan koyu kalır (kapak siyah). Üretimden önce aşağıdaki listeye bak, yeni paleti seçince buraya ekle.
@@ -17,4 +18,5 @@ Kullanılan paletler (arka plan / vurgu 1 / vurgu 2):
 - 2026-12-01 VBA PDF: koyu bordo / limon sarısı / pembe
 - 2026-12-02 ETARİHLİ: kömür grisi / kırmızı / çelik gümüşü
 - 2026-12-03 SATIR RENKLENDİRME: koyu kahve / bakır / nane yeşili (krem yazı)
+- 2026-12-04 BAĞIMLI LİSTE: petrol mavisi / mercan / vanilya sarısı
 Yakın zamanda denenmemiş yönler: kömür grisi + kırmızı; koyu orman yeşili + krem; petrol mavisi + mercan; koyu kahve + bakır/altın; derin mor + fuşya; çivit mavisi + kiremit/şeftali.
