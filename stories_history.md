@@ -5,3 +5,4 @@
 - 2026-12-02: Alt + = ile Otomatik Toplam (Mac: ⌘ + Shift + T)
 - 2026-12-03: Ctrl+Shift+L ile filtreyi aç/kapat (Mac: ⌘ + Shift + F)
 - 2026-12-04: Ctrl+Enter ile seçili hücrelere tek seferde aynı veriyi/formülü girme (Mac: ⌘ + Return)
+- 2026-12-07: F4 ile hücre adresini sabitleme ($C$1 → C$1 → $C1 → C1; Mac: ⌘ + T)
