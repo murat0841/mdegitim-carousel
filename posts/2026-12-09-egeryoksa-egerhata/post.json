@@ -1,0 +1,4 @@
+{
+  "buffer_post_id": "6b190d20896e10bc6c9c736d",
+  "caption": "DÜŞEYARA \"YOK\" hatası verdi, sen de EĞERHATA ile mi gizledin? 👀\n\nEĞERHATA her hatayı gizler. Fonksiyon adını yanlış yazsan (AD? hatası) bile ekranda \"Bulunamadı\" görürsün, bozuk formülü fark etmezsin.\n\nArama formüllerinde daha güvenli yol:\n=EĞERYOKSA(DÜŞEYARA(E2;$A$2:$B$100;2;0);\"Bulunamadı\")\n\n✅ EĞERYOKSA yalnızca YOK hatasını yakalar (Excel 2013 ve üzeri)\n✅ EĞERHATA tüm hataları yakalar, bölme gibi hesaplarda kullan\n✅ ÇAPRAZARA'da 4. bağımsız değişken zaten \"bulunamazsa\"\n\nKaydet, DÜŞEYARA yazarken lazım olacak. Sen en çok hangi formülde YOK hatası görüyorsun? Yorumlara yaz 👇\n\n#excel #exceltips #düşeyara #exceleğitimi #mdegitim"
+}
