@@ -7,3 +7,4 @@
 - 2026-12-04: Ctrl+Enter ile seçili hücrelere tek seferde aynı veriyi/formülü girme (Mac: ⌘ + Return)
 - 2026-12-07: F4 ile hücre adresini sabitleme ($C$1 → C$1 → $C1 → C1; Mac: ⌘ + T)
 - 2026-12-08: Doldurma tutamacına çift tıklayarak formülü veri sonuna kadar kopyalama (yan sütunda boşlukta durur)
+- 2026-12-09: Alt + Enter ile hücre içinde yeni satıra geçme (Windows; Mac kısayolu doğrulanamadığı için görselde yok)
