@@ -9,6 +9,7 @@
 - 2026-12-04: Bağımlı açılır liste (şehir→ilçe, DOLAYLI + Seçimden Oluştur, boşluk için YERİNEKOY)
 - 2026-12-07: FİLTRE işlevi (tek formülle tüm eşleşmeler, çoklu şart * ve +, Excel 2021/365)
 - 2026-12-08: Veri Doğrulama + EĞERSAY ile tekrarlı girişi engelleme (Özel formül, Hata Uyarısı, Geçersiz Veriyi Daire İçine Al)
+- 2026-12-09: EĞERYOKSA vs EĞERHATA (DÜŞEYARA #YOK hatasını doğru gizleme, EĞERHATA her hatayı gizler)
 
 ## Palet kuralı (kullanıcı talimatı, kalıcı)
 Her yeni carousel önceki hiçbir paletle aynı veya benzer olmayacak. Sadece ton değiştirmek yetmez; ana renk ailesi ve vurgu renkleri farklı olmalı. Arka plan koyu kalır (kapak siyah). Üretimden önce aşağıdaki listeye bak, yeni paleti seçince buraya ekle.
@@ -23,4 +24,5 @@ Kullanılan paletler (arka plan / vurgu 1 / vurgu 2):
 - 2026-12-04 BAĞIMLI LİSTE: petrol mavisi / mercan / vanilya sarısı
 - 2026-12-07 FİLTRE: derin mor / fuşya / limon yeşili
 - 2026-12-08 TEKRARLI GİRİŞ: koyu zeytin / şeftali / peygamber çiçeği mavisi
+- 2026-12-09 EĞERYOKSA/EĞERHATA: koyu orman yeşili / kiremit / krem
 Yakın zamanda denenmemiş yönler: kömür grisi + kırmızı; koyu orman yeşili + krem; petrol mavisi + mercan; koyu kahve + bakır/altın; derin mor + fuşya; çivit mavisi + kiremit/şeftali.
