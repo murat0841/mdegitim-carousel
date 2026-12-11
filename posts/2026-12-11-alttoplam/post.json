@@ -1,0 +1,4 @@
+{
+  "buffer_post_id": "6b1b94b104d05f6a7373549a",
+  "caption": "Listeyi filtreledin ama alttaki toplam hiç değişmedi mi? 🤔\n\nTOPLA gizlenen satırları da toplar. ALTTOPLAM ise filtreyle gizlenenleri hesaba katmaz.\n\n✅ Formül: =ALTTOPLAM(9;B2:B6)\n✅ Elle gizlediğin satırlar da sayılmasın istersen: =ALTTOPLAM(109;B2:B6)\n⌨️ Filtreli listede Alt + = tuşlarına basınca Excel ALTTOPLAM yazar (Windows).\nℹ️ Türkçe Excel'de ayraç noktalı virgüldür.\n\n📌 Kaydet, rapor hazırlayan arkadaşınla paylaş ve @mdegitim hesabını takip et.\n💬 Sen listelerinde en çok hangi hesabı yapıyorsun? Yorumlara yaz.\n\n#excel #exceleğitimi #exceltüyoları #ofisipuçları #alttoplam"
+}
