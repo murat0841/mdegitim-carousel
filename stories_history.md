@@ -9,3 +9,4 @@
 - 2026-12-08: Doldurma tutamacına çift tıklayarak formülü veri sonuna kadar kopyalama (yan sütunda boşlukta durur)
 - 2026-12-09: Alt + Enter ile hücre içinde yeni satıra geçme (Windows; Mac kısayolu doğrulanamadığı için görselde yok)
 - 2026-12-10: Sütun başlığının sağ kenarlığına çift tıklayarak sütunu içeriğe sığdırma (##### görünümü; çoklu sütun seçimi)
+- 2026-12-11: Biçim Boyacısı'na çift tıklayarak aynı biçimi birçok yere uygulama (bitince Esc)
