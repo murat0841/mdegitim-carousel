@@ -11,6 +11,7 @@
 - 2026-12-08: Veri Doğrulama + EĞERSAY ile tekrarlı girişi engelleme (Özel formül, Hata Uyarısı, Geçersiz Veriyi Daire İçine Al)
 - 2026-12-09: EĞERYOKSA vs EĞERHATA (DÜŞEYARA #YOK hatasını doğru gizleme, EĞERHATA her hatayı gizler)
 - 2026-12-10: VBA ile tamamen boş satırları tek tıkla silme (UsedRange, CountA, Step -1; geri alınamaz, önce yedek)
+- 2026-12-11: ALTTOPLAM ile filtrelenmiş listede doğru toplam (9 ve 109 farkı, Alt + =)
 
 ## Palet kuralı (kullanıcı talimatı, kalıcı)
 Her yeni carousel önceki hiçbir paletle aynı veya benzer olmayacak. Sadece ton değiştirmek yetmez; ana renk ailesi ve vurgu renkleri farklı olmalı. Arka plan koyu kalır (kapak siyah). Üretimden önce aşağıdaki listeye bak, yeni paleti seçince buraya ekle.
@@ -27,4 +28,5 @@ Kullanılan paletler (arka plan / vurgu 1 / vurgu 2):
 - 2026-12-08 TEKRARLI GİRİŞ: koyu zeytin / şeftali / peygamber çiçeği mavisi
 - 2026-12-09 EĞERYOKSA/EĞERHATA: koyu orman yeşili / kiremit / krem
 - 2026-12-10 VBA BOŞ SATIR: yanık pas kızılı / gök mavisi / açık leylak
+- 2026-12-11 ALTTOPLAM: koyu hardal / gül pembesi / akuamarin
 Yakın zamanda denenmemiş yönler: kömür grisi + kırmızı; koyu orman yeşili + krem; petrol mavisi + mercan; koyu kahve + bakır/altın; derin mor + fuşya; çivit mavisi + kiremit/şeftali.
