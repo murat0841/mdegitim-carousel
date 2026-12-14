@@ -1,0 +1,4 @@
+{
+ "buffer_post_id": "6b1f8a6c5f81751efe50fe5b",
+ "caption": "İş günlerini hâlâ takvimden parmakla mı sayıyorsun? 📅\n\nİki tarihi çıkarmak hafta sonlarını ve tatilleri de sayar. TAMİŞGÜNÜ ise yalnız iş günlerini verir.\n\n✅ İş günü say: =TAMİŞGÜNÜ(A2;B2;D2:D10)\n✅ 10 iş günü sonraki tarih: =İŞGÜNÜ(A2;10;D2:D10)\n✅ Cumartesi çalışılıyorsa: =TAMİŞGÜNÜ.ULUSL(A2;B2;11;D2:D10)\nℹ️ D2:D10 senin tatil listen. Excel resmî tatilleri kendisi bilmez. Listeye yazdığın gün tam gün tatil sayılır.\nℹ️ Türkçe Excel'de ayraç noktalı virgüldür. .ULUSL sürümü Excel 2010 ve sonrasında var.\n\n📌 Kaydet, teslim tarihi takip eden arkadaşınla paylaş ve @mdegitim hesabını takip et.\n💬 Senin iş yerinde Cumartesi çalışılıyor mu? Yorumlara yaz.\n\n#excel #exceleğitimi #exceltüyoları #ofisipuçları #işgünü"
+}
