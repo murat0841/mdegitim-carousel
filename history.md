@@ -13,6 +13,7 @@
 - 2026-12-10: VBA ile tamamen boş satırları tek tıkla silme (UsedRange, CountA, Step -1; geri alınamaz, önce yedek)
 - 2026-12-11: ALTTOPLAM ile filtrelenmiş listede doğru toplam (9 ve 109 farkı, Alt + =)
 - 2026-12-14: TAMİŞGÜNÜ / İŞGÜNÜ ile iş günü ve teslim tarihi hesabı (TAMİŞGÜNÜ.ULUSL kod 11, Cumartesi çalışılan yerler)
+- 2026-12-15: METİNBİRLEŞTİR (listeyi tek hücrede birleştirme, DOĞRU/YANLIŞ boşları atla, EĞER ile şartlı; Excel 2019+)
 
 ## Palet kuralı (kullanıcı talimatı, kalıcı)
 Her yeni carousel önceki hiçbir paletle aynı veya benzer olmayacak. Sadece ton değiştirmek yetmez; ana renk ailesi ve vurgu renkleri farklı olmalı. Arka plan koyu kalır (kapak siyah). Üretimden önce aşağıdaki listeye bak, yeni paleti seçince buraya ekle.
@@ -31,4 +32,5 @@ Kullanılan paletler (arka plan / vurgu 1 / vurgu 2):
 - 2026-12-10 VBA BOŞ SATIR: yanık pas kızılı / gök mavisi / açık leylak
 - 2026-12-11 ALTTOPLAM: koyu hardal / gül pembesi / akuamarin
 - 2026-12-14 TAMİŞGÜNÜ: koyu ahududu / buz camgöbeği / safran
+- 2026-12-15 METİNBİRLEŞTİR: koyu çivit / elma yeşili / kum bej
 Yakın zamanda denenmemiş yönler: kömür grisi + kırmızı; koyu orman yeşili + krem; petrol mavisi + mercan; koyu kahve + bakır/altın; derin mor + fuşya; çivit mavisi + kiremit/şeftali.
