@@ -1,0 +1,4 @@
+{
+ "buffer_post_id": "6b20daa380293ebbbd3b8b49",
+ "caption": "Listeyi virgülle elle mi yazıyorsun? ✍️\n\nMETİNBİRLEŞTİR ile aralıktaki tüm metinleri tek hücrede, istediğin ayraçla birleştir.\n\n✅ Listeyi birleştir: =METİNBİRLEŞTİR(\", \";DOĞRU;A2:A6)\n✅ Şarta göre birleştir: =METİNBİRLEŞTİR(\", \";DOĞRU;EĞER(B2:B6=\"Ankara\";A2:A6;\"\"))\nℹ️ DOĞRU yazarsan boş hücreler atlanır. YANLIŞ yazarsan boşlar da ayraçla yazılır.\nℹ️ İşlev Excel 2019, 2021, 2024 ve Microsoft 365'te var. EĞER'li formülde Excel 2019'da Ctrl + Shift + Enter gerekir.\nℹ️ Türkçe Excel'de ayraç noktalı virgüldür.\n\n📌 Kaydet, listeleri elle birleştiren arkadaşınla paylaş ve @mdegitim hesabını takip et.\n💬 Bu formülü hangi listede kullanırdın? Yorumlara yaz.\n\n#excel #exceleğitimi #exceltüyoları #ofisipuçları #metinbirleştir"
+}
