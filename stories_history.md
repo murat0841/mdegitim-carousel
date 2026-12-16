@@ -12,3 +12,4 @@
 - 2026-12-11: Biçim Boyacısı'na çift tıklayarak aynı biçimi birçok yere uygulama (bitince Esc)
 - 2026-12-14: Ctrl + ok tuşu ile veri bloğunun sonuna atlama, + Shift ile oraya kadar seçme (boş hücreden önce durur; Mac: ⌘ + ok)
 - 2026-12-15: Ctrl + 1 ile Hücreleri Biçimlendir penceresini açma (Sayı, Hizalama, Yazı Tipi, Kenarlık, Dolgu, Koruma; Mac: ⌘ + 1)
+- 2026-12-16: Formül yazmadan durum çubuğunda Ortalama / Say / Toplam görme (Min/Maks için çubuğa sağ tık)
