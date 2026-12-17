@@ -13,3 +13,4 @@
 - 2026-12-14: Ctrl + ok tuşu ile veri bloğunun sonuna atlama, + Shift ile oraya kadar seçme (boş hücreden önce durur; Mac: ⌘ + ok)
 - 2026-12-15: Ctrl + 1 ile Hücreleri Biçimlendir penceresini açma (Sayı, Hizalama, Yazı Tipi, Kenarlık, Dolgu, Koruma; Mac: ⌘ + 1)
 - 2026-12-16: Formül yazmadan durum çubuğunda Ortalama / Say / Toplam görme (Min/Maks için çubuğa sağ tık)
+- 2026-12-17: Ctrl + D ile üstteki hücreyi aşağıya kopyalama (Aşağı Doldur; formülde göreli başvurular kayar; Mac kısayolu kaynaklar çeliştiği için görselde yok)
