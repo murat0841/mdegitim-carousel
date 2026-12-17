@@ -34,5 +34,7 @@ Kullanılan paletler (arka plan / vurgu 1 / vurgu 2):
 - 2026-12-14 TAMİŞGÜNÜ: koyu ahududu / buz camgöbeği / safran
 - 2026-12-15 METİNBİRLEŞTİR: koyu çivit / elma yeşili / kum bej
 - 2026-12-16 VBA SAYFA LİSTESİ: arduvaz grisi / neon turuncu / orkide
+- 2026-12-17 İKİ LİSTE KARŞILAŞTIRMA: sıcak vizon / kobalt mavisi / fıstık yeşili
 Yakın zamanda denenmemiş yönler: kömür grisi + kırmızı; koyu orman yeşili + krem; petrol mavisi + mercan; koyu kahve + bakır/altın; derin mor + fuşya; çivit mavisi + kiremit/şeftali.
 - 2026-12-16: VBA ile tıklanabilir sayfa listesi (SayfaListesi makrosu, Hyperlinks.Add; sayfa oklarına sağ tık, Ctrl + PageUp/PageDown)
+- 2026-12-17: EĞERSAY ile iki listeyi karşılaştırıp eksikleri bulma (EĞER + EĞERSAY=0, FİLTRE ile eksik listesi 2021/365, KIRP ile boşluk temizliği)
