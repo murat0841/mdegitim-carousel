@@ -1,0 +1,4 @@
+{
+ "buffer_post_id": "6b237d75f2e4ce8c6e6466f9",
+ "caption": "İki liste var, kim eksik? 🔍\n\nGözle tek tek arama. EĞERSAY, bir ismin diğer listede kaç kez geçtiğini sayar; sonuç 0 ise o isim eksiktir.\n\n✅ =EĞER(EĞERSAY($D$2:$D$100;A2)=0;\"Ödemedi\";\"Ödedi\")\n✅ B2'ye yaz, aşağı doldur\n✅ Eksikleri ayrı liste yap (Excel 2021 / Microsoft 365): =FİLTRE(A2:A7;EĞERSAY(D2:D100;A2:A7)=0;\"Eksik yok\")\nℹ️ Gizli boşluk varsa isim eşleşmez; KIRP ile temizle.\nℹ️ Aynı isimli kişiler varsa numara ya da kod karşılaştır.\n\n📌 Kaydet, liste karşılaştıran arkadaşınla paylaş ve @mdegitim hesabını takip et.\n💬 Sen iki listeyi nasıl karşılaştırıyorsun? Yorumlara yaz.\n\n#excel #exceleğitimi #excelformülleri #exceltüyoları #eğersay"
+}
