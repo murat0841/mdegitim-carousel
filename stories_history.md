@@ -14,3 +14,4 @@
 - 2026-12-15: Ctrl + 1 ile Hücreleri Biçimlendir penceresini açma (Sayı, Hizalama, Yazı Tipi, Kenarlık, Dolgu, Koruma; Mac: ⌘ + 1)
 - 2026-12-16: Formül yazmadan durum çubuğunda Ortalama / Say / Toplam görme (Min/Maks için çubuğa sağ tık)
 - 2026-12-17: Ctrl + D ile üstteki hücreyi aşağıya kopyalama (Aşağı Doldur; formülde göreli başvurular kayar; Mac kısayolu kaynaklar çeliştiği için görselde yok)
+- 2026-12-18: Shift + Boşluk ile satırı, Ctrl + Boşluk ile sütunu seçme (Windows; Mac kısayolu macOS giriş kaynağı kısayoluyla çakışabildiği için görselde yok; palet: derin indigo-mor / limon yeşili / pembe)
