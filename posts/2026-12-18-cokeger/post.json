@@ -1,0 +1,4 @@
+{
+ "buffer_post_id": "6b24cf1f4242b7afb62f55f8",
+ "caption": "İç içe EĞER yazmaktan yoruldun mu? 😅\n\nÇOKEĞER ile şartları alt alta, sade yaz. İlk doğru çıkan şart kazanır.\n\n✅ =ÇOKEĞER(B2>=100000;\"Altın\";B2>=50000;\"Gümüş\";B2>=20000;\"Bronz\";DOĞRU;\"Prim yok\")\n✅ Büyükten küçüğe sırala\n✅ Sona DOĞRU yaz; hiçbir şart tutmazsa bu değer çıkar\nℹ️ DOĞRU olmazsa ve şart tutmazsa YOK hatası görürsün.\nℹ️ Excel 2019, 2021 ve Microsoft 365'te çalışır; daha eski sürümde iç içe EĞER kullan.\n\n📌 Kaydet, iç içe EĞER yazan arkadaşınla paylaş ve @mdegitim hesabını takip et.\n💬 En uzun EĞER formülün kaç şartlıydı? Yorumlara yaz.\n\n#excel #exceleğitimi #excelformülleri #exceltüyoları #çokeğer"
+}
