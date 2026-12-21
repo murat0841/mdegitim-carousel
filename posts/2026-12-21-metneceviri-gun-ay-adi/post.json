@@ -1,0 +1,4 @@
+{
+ "buffer_post_id": "6b28c3a169ca630ae279a130",
+ "caption": "Tarihin gün adını elle mi yazıyorsun? 😅\n\nMETNEÇEVİR ile gün ve ay adı otomatik gelsin. Tarih değişince sonuç da değişir.\n\n✅ Gün adı: =METNEÇEVİR(A2;\"gggg\") → Pazartesi\n✅ Ay adı: =METNEÇEVİR(A2;\"aaaa\") → Aralık\n✅ Yıl için \"yyyy\", gün sayısı için \"gg\" kullan\nℹ️ Sonuç metindir; sayı gibi toplanmaz, tarih gibi sıralanmaz. Asıl tarih sütununu koru.\nℹ️ Kodlar Excel diline göre değişir; İngilizce Excel'de \"dddd\" ve \"mmmm\" kullanılır.\n\n📌 Kaydet, tarihleri elle yazan arkadaşınla paylaş ve @mdegitim hesabını takip et.\n💬 Hangi tarih işini formüle bağlamak istersin? Yorumlara yaz.\n\n#excel #exceleğitimi #excelformülleri #exceltüyoları #metneçevir"
+}
