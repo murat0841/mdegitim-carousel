@@ -16,3 +16,4 @@
 - 2026-12-17: Ctrl + D ile üstteki hücreyi aşağıya kopyalama (Aşağı Doldur; formülde göreli başvurular kayar; Mac kısayolu kaynaklar çeliştiği için görselde yok)
 - 2026-12-18: Shift + Boşluk ile satırı, Ctrl + Boşluk ile sütunu seçme (Windows; Mac kısayolu macOS giriş kaynağı kısayoluyla çakışabildiği için görselde yok; palet: derin indigo-mor / limon yeşili / pembe)
 - 2026-12-21: Alt + ↓ ile sütunda daha önce yazılanları listeleyip seçme (Windows; Mac kısayolu doğrulanamadığı için görselde yok; palet: koyu kahve / bakır / altın-krem)
+- 2026-12-22: Ctrl + Shift + ; ile bugünün tarihini sabit değer olarak girme (Saat: Ctrl + Shift + :; her gün güncellenen için =BUGÜN(); Windows; Mac kısayolu Microsoft sayfasında doğrulanamadığı için görselde yok; palet: gece mavisi / turkuaz / mercan)
