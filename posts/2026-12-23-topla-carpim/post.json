@@ -1,0 +1,4 @@
+{
+ "buffer_post_id": "6b2b669526d3a0dbe56e4d65",
+ "caption": "Toplam tutarı bulmak için ek sütun mu açıyorsun? 😅\n\nTOPLA.ÇARPIM, iki aralığı satır satır çarpar ve sonuçları tek formülde toplar.\n\n✅ Adet B2:B5, fiyat C2:C5 aralığında olsun\n✅ =TOPLA.ÇARPIM(B2:B5;C2:C5) yaz\n✅ Örnekte sonuç 184 çıkar\n✅ Şart için: =TOPLA.ÇARPIM((A2:A5=\"Defter\")*B2:B5*C2:C5)\nℹ️ Aralıkların satır sayısı eşit olmalı, yoksa DEĞER hatası alırsın.\nℹ️ Tüm Excel sürümlerinde çalışır. Türkçe Excel'de ayraç noktalı virgüldür (;).\n\n📌 Kaydet, ek sütunla toplayan arkadaşınla paylaş ve @mdegitim hesabını takip et.\n💬 Hangi toplamı tek formülle bulurdun? Yorumlara yaz.\n\n#excel #exceleğitimi #exceltüyoları #toplaçarpım #formül"
+}
