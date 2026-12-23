@@ -17,3 +17,4 @@
 - 2026-12-18: Shift + Boşluk ile satırı, Ctrl + Boşluk ile sütunu seçme (Windows; Mac kısayolu macOS giriş kaynağı kısayoluyla çakışabildiği için görselde yok; palet: derin indigo-mor / limon yeşili / pembe)
 - 2026-12-21: Alt + ↓ ile sütunda daha önce yazılanları listeleyip seçme (Windows; Mac kısayolu doğrulanamadığı için görselde yok; palet: koyu kahve / bakır / altın-krem)
 - 2026-12-22: Ctrl + Shift + ; ile bugünün tarihini sabit değer olarak girme (Saat: Ctrl + Shift + :; her gün güncellenen için =BUGÜN(); Windows; Mac kısayolu Microsoft sayfasında doğrulanamadığı için görselde yok; palet: gece mavisi / turkuaz / mercan)
+- 2026-12-23: Ctrl + PgDn / Ctrl + PgUp ile sonraki/önceki sayfa sekmesine geçme (Windows; Mac kısayolu kaynaklar çeliştiği için görselde yok; palet: kömür / kızıl turuncu / gök mavisi)
