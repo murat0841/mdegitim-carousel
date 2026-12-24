@@ -1,0 +1,4 @@
+{
+ "buffer_post_id": "6b2cb80aa67e7d5caa745c35",
+ "caption": "DÜŞEYARA sola bakamaz. Peki aradığın değer sonucun sağındaysa? 🤔\n\nİNDİS + KAÇINCI ikilisi her yöne bakar: KAÇINCI satır numarasını bulur, İNDİS o satırdaki değeri getirir.\n\n✅ Ad A2:A5, Sicil B2:B5 aralığında olsun\n✅ E2 hücresine aranan sicili yaz (103)\n✅ =İNDİS(A2:A5;KAÇINCI(E2;B2:B5;0)) yaz\n✅ Örnekte sonuç Zeynep çıkar\nℹ️ Sondaki 0, tam eşleşme demektir. Unutma.\nℹ️ Bulunamazsa YOK hatası yerine mesaj için: =EĞERYOKSA(İNDİS(A2:A5;KAÇINCI(E2;B2:B5;0));\"Yok\") (Excel 2013 ve üzeri)\nℹ️ İNDİS + KAÇINCI tüm Excel sürümlerinde çalışır. Türkçe Excel'de ayraç noktalı virgüldür (;).\n\n📌 Kaydet, DÜŞEYARA ile uğraşan arkadaşınla paylaş ve @mdegitim hesabını takip et.\n💬 Hangi aramayı sola doğru yapmak istersin? Yorumlara yaz.\n\n#excel #exceleğitimi #exceltüyoları #indiskaçıncı #formül"
+}
