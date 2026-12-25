@@ -40,6 +40,7 @@ Kullanılan paletler (arka plan / vurgu 1 / vurgu 2):
 - 2026-12-22 HIZLI DOLDURMA: koyu deniz yeşili / limon-lime / eflatun
 - 2026-12-23 TOPLA.ÇARPIM: koyu çelik mavisi / ayçiçeği sarısı / şeker pembesi
 - 2026-12-24 İNDİS+KAÇINCI: koyu kakao / elektrik mavisi / lavanta
+- 2026-12-25 EĞERSAY JOKER: koyu patlıcan-vişne / bal sarısı / buz turkuazı
 Yakın zamanda denenmemiş yönler: kömür grisi + kırmızı; koyu orman yeşili + krem; petrol mavisi + mercan; koyu kahve + bakır/altın; derin mor + fuşya; çivit mavisi + kiremit/şeftali.
 - 2026-12-16: VBA ile tıklanabilir sayfa listesi (SayfaListesi makrosu, Hyperlinks.Add; sayfa oklarına sağ tık, Ctrl + PageUp/PageDown)
 - 2026-12-17: EĞERSAY ile iki listeyi karşılaştırıp eksikleri bulma (EĞER + EĞERSAY=0, FİLTRE ile eksik listesi 2021/365, KIRP ile boşluk temizliği)
@@ -48,3 +49,4 @@ Yakın zamanda denenmemiş yönler: kömür grisi + kırmızı; koyu orman yeşi
 - 2026-12-22: Hızlı Doldurma Ctrl+E (örnekten desen öğrenir, Ad Soyad → A. Kaya; sonuç sabit değerdir, kaynak değişirse yenilenmez; Excel 2013+)
 - 2026-12-23: TOPLA.ÇARPIM ile yardımcı sütunsuz Adet×Fiyat toplamı (şart için (A2:A5="Defter")*B2:B5*C2:C5, aralık boyutu eşit olmalı yoksa #DEĞER!; tüm sürümler)
 - 2026-12-24: İNDİS + KAÇINCI ile sola doğru arama (DÜŞEYARA sola bakamaz; sona 0 tam eşleşme; #YOK için EĞERYOKSA Excel 2013+; tüm sürümler)
+- 2026-12-25: EĞERSAY ile joker karakter (*, ?, ~; "*Kalem*" içeren, "*"&D1&"*" hücre bağlama, "*~?*" gerçek ? arama; ETOPLA/ÇOKETOPLA/DÜŞEYARA/KAÇINCI'da da çalışır; tüm sürümler)
