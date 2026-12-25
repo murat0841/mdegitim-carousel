@@ -19,3 +19,4 @@
 - 2026-12-22: Ctrl + Shift + ; ile bugünün tarihini sabit değer olarak girme (Saat: Ctrl + Shift + :; her gün güncellenen için =BUGÜN(); Windows; Mac kısayolu Microsoft sayfasında doğrulanamadığı için görselde yok; palet: gece mavisi / turkuaz / mercan)
 - 2026-12-23: Ctrl + PgDn / Ctrl + PgUp ile sonraki/önceki sayfa sekmesine geçme (Windows; Mac kısayolu kaynaklar çeliştiği için görselde yok; palet: kömür / kızıl turuncu / gök mavisi)
 - 2026-12-24: Ctrl + Home ile A1 hücresine dönme (Ctrl + End: son kullanılan hücre; Windows; Mac kısayolu doğrulanamadığı için görselde yok; dondurulmuş bölmede ilk kaydırılabilir hücreye gider; palet: koyu erik / pembe / limon yeşili)
+- 2026-12-25: F2 ile hücreyi çift tıklamadan düzenleme (imleç metnin sonunda; formülde kullanılan hücreler renkli çerçeveli; Enter ile bitir; Windows; Mac kısayolu doğrulanamadığı için görselde yok; palet: koyu orman yeşili / nane / krem)
