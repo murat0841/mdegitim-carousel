@@ -1,0 +1,4 @@
+{
+ "buffer_post_id": "6b31fe337b4f623d92cb8d71",
+ "caption": "Ad ve soyad aynı hücrede mi? 🤔 Elle bölmene gerek yok, SOLDAN + BUL ile tek formülde ayır.\n\nBUL boşluğun kaçıncı karakterde olduğunu bulur. Örneğin \"Ayşe Yılmaz\" için sonuç 5'tir. Bir eksiğini SOLDAN'a verirsen adı alırsın.\n\n✅ Ad için: =SOLDAN(A2;BUL(\" \";A2)-1)\n✅ Soyad için: =SAĞDAN(A2;UZUNLUK(A2)-BUL(\" \";A2))\nℹ️ Boşluk yoksa hata çıkar. Bunu EĞERHATA ile sar: =EĞERHATA(SOLDAN(A2;BUL(\" \";A2)-1);A2)\nℹ️ \"Can Ali Demir\" gibi isimlerde ilk boşluğa göre bölünür: ad Can, soyad Ali Demir olur.\nℹ️ Türkçe Excel'de ayraç noktalı virgüldür (;). Tüm Excel sürümlerinde çalışır.\n\n📌 Kaydet, elle ayıran arkadaşınla paylaş ve @mdegitim hesabını takip et.\n💬 Hangi listeyi bölmek istersin? Yorumlara yaz.\n\n#excel #exceleğitimi #exceltüyoları #soldan #formül"
+}
