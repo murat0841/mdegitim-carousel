@@ -42,6 +42,7 @@ Kullanılan paletler (arka plan / vurgu 1 / vurgu 2):
 - 2026-12-24 İNDİS+KAÇINCI: koyu kakao / elektrik mavisi / lavanta
 - 2026-12-25 EĞERSAY JOKER: koyu patlıcan-vişne / bal sarısı / buz turkuazı
 - 2026-12-28 SOLDAN+BUL: koyu duman moru / kiremit / pudra mavisi
+- 2026-12-29 KYUVARLA: koyu grafit-çam yeşili / menekşe / sıcak sarı
 Yakın zamanda denenmemiş yönler: kömür grisi + kırmızı; koyu orman yeşili + krem; petrol mavisi + mercan; koyu kahve + bakır/altın; derin mor + fuşya; çivit mavisi + kiremit/şeftali.
 - 2026-12-16: VBA ile tıklanabilir sayfa listesi (SayfaListesi makrosu, Hyperlinks.Add; sayfa oklarına sağ tık, Ctrl + PageUp/PageDown)
 - 2026-12-17: EĞERSAY ile iki listeyi karşılaştırıp eksikleri bulma (EĞER + EĞERSAY=0, FİLTRE ile eksik listesi 2021/365, KIRP ile boşluk temizliği)
@@ -52,3 +53,4 @@ Yakın zamanda denenmemiş yönler: kömür grisi + kırmızı; koyu orman yeşi
 - 2026-12-24: İNDİS + KAÇINCI ile sola doğru arama (DÜŞEYARA sola bakamaz; sona 0 tam eşleşme; #YOK için EĞERYOKSA Excel 2013+; tüm sürümler)
 - 2026-12-25: EĞERSAY ile joker karakter (*, ?, ~; "*Kalem*" içeren, "*"&D1&"*" hücre bağlama, "*~?*" gerçek ? arama; ETOPLA/ÇOKETOPLA/DÜŞEYARA/KAÇINCI'da da çalışır; tüm sürümler)
 - 2026-12-28: SOLDAN + BUL ile Ad Soyad'ı ayırma (SOLDAN(A2;BUL(" ";A2)-1), SAĞDAN(A2;UZUNLUK(A2)-BUL(" ";A2)); boşluk yoksa #DEĞER!, EĞERHATA ile sar; ilk boşluğa göre böler; tüm sürümler)
+- 2026-12-29: KYUVARLA ile fiyatı 5'in katına yuvarlama (=KYUVARLA(A2;5), kuruş için 0,05, tam ortada sıfırdan uzağa yuvarlar 12,50→15, sayı ve kat işareti farklıysa #SAYI!; Excel 2007+)
