@@ -1,0 +1,4 @@
+{
+ "buffer_post_id": "6b334fe47ea0379e221e0692",
+ "caption": "Fiyat listende 47,60 ₺ gibi kuruşlu rakamlar mı çıkıyor? 🤔 KYUVARLA ile tek formülde 5'in katına yuvarla.\n\nKYUVARLA, sayıyı verdiğin katın en yakın değerine yuvarlar. 47,60 için kat 5 ise sonuç 50 olur.\n\n✅ 5'in katı için: =KYUVARLA(A2;5)\n✅ Kuruş için: =KYUVARLA(A2;0,05) (12,37 → 12,35)\nℹ️ Tam ortada yukarı yuvarlar: 12,50 → 15.\nℹ️ Sayı ve kat aynı işaretli olmalı, yoksa Excel hata verir.\nℹ️ Türkçe Excel'de ayraç noktalı virgüldür (;). Excel 2007 ve sonrasında çalışır.\n\n📌 Kaydet, fiyat listesi hazırlayan arkadaşınla paylaş ve @mdegitim hesabını takip et.\n💬 Sen hangi katlara yuvarlıyorsun: 5, 10, 0,50? Yorumlara yaz.\n\n#excel #exceleğitimi #exceltüyoları #kyuvarla #formül"
+}
