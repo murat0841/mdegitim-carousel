@@ -1,0 +1,4 @@
+{
+ "buffer_post_id": "6b35f2b7897ea29066e874c0",
+ "caption": "Telefon numaraların tire, boşluk ve parantezle karışık mı yazılmış? 📞 Tek tek silmek yerine YERİNEKOY kullan.\n\nYERİNEKOY, metindeki bir karakteri başka bir karakterle değiştirir. Yerine boş tırnak (\"\") yazarsan karakteri siler.\n\n✅ Tire sil: =YERİNEKOY(A2;\"-\";\"\")\n✅ Boşluk ve tire sil: =YERİNEKOY(YERİNEKOY(A2;\" \";\"\");\"-\";\"\")\n✅ 0532-123 45 67 → 05321234567\nℹ️ Sonuç metindir, baştaki 0 silinmez. Sayı gerekirse DEĞER kullan.\nℹ️ Büyük/küçük harf duyarlıdır. 4. değer 1 yazarsan sadece ilk eşleşme değişir.\nℹ️ Tüm Excel sürümlerinde çalışır.\n\n📌 Kaydet, liste temizleyen arkadaşınla paylaş ve @mdegitim hesabını takip et.\n💬 Listende en çok hangi karakter dağınık? Yorumlara yaz.\n\n#excel #exceleğitimi #exceltüyoları #yerinekoy #formül"
+}
