@@ -44,6 +44,7 @@ Kullanılan paletler (arka plan / vurgu 1 / vurgu 2):
 - 2026-12-28 SOLDAN+BUL: koyu duman moru / kiremit / pudra mavisi
 - 2026-12-29 KYUVARLA: koyu grafit-çam yeşili / menekşe / sıcak sarı
 - 2026-12-30 3B TOPLAMA: koyu ultramarin / domates kırmızısı / nane
+- 2026-12-31 YERİNEKOY: koyu kaktüs grisi-yeşil / karpuz kırmızısı / gök mavisi
 Yakın zamanda denenmemiş yönler: kömür grisi + kırmızı; koyu orman yeşili + krem; petrol mavisi + mercan; koyu kahve + bakır/altın; derin mor + fuşya; çivit mavisi + kiremit/şeftali.
 - 2026-12-16: VBA ile tıklanabilir sayfa listesi (SayfaListesi makrosu, Hyperlinks.Add; sayfa oklarına sağ tık, Ctrl + PageUp/PageDown)
 - 2026-12-17: EĞERSAY ile iki listeyi karşılaştırıp eksikleri bulma (EĞER + EĞERSAY=0, FİLTRE ile eksik listesi 2021/365, KIRP ile boşluk temizliği)
@@ -56,3 +57,4 @@ Yakın zamanda denenmemiş yönler: kömür grisi + kırmızı; koyu orman yeşi
 - 2026-12-28: SOLDAN + BUL ile Ad Soyad'ı ayırma (SOLDAN(A2;BUL(" ";A2)-1), SAĞDAN(A2;UZUNLUK(A2)-BUL(" ";A2)); boşluk yoksa #DEĞER!, EĞERHATA ile sar; ilk boşluğa göre böler; tüm sürümler)
 - 2026-12-29: KYUVARLA ile fiyatı 5'in katına yuvarlama (=KYUVARLA(A2;5), kuruş için 0,05, tam ortada sıfırdan uzağa yuvarlar 12,50→15, sayı ve kat işareti farklıysa #SAYI!; Excel 2007+)
 - 2026-12-30: 3B başvuru ile birden çok sayfayı tek formülde toplama (=TOPLA(Ocak:Mart!B2), boşluklu adda 'Ocak 26:Mart 26'!B2 tırnak, aralık dışına özet sayfası yoksa döngüsel başvuru, ORTALAMA/MAK/MİN çalışır ETOPLA çalışmaz; tüm sürümler)
+- 2026-12-31: YERİNEKOY ile telefon numarasından tire/boşluk temizleme (=YERİNEKOY(YERİNEKOY(A2;" ";"");"-";""), boş tırnak siler, sonuç metindir DEĞER ile sayıya, büyük/küçük harf duyarlı, 4. değer kaçıncı_metin; tüm sürümler)
