@@ -1,0 +1,4 @@
+{
+ "buffer_post_id": "6b3744324ded4d9c91ca7185",
+ "caption": "Ayın son günü 28 mi, 30 mu, 31 mi? 📅 Takvime bakıp elle yazma, SERİAY kullan.\n\nSERİAY, bir tarihten belirttiğin ay kadar ileri veya geri giderek o ayın son gününü verir. Şubatı ve artık yılı kendisi bulur.\n\n✅ Aynı ayın son günü: =SERİAY(A2;0)\n✅ Gelecek ayın sonu: =SERİAY(A2;1)\n✅ Önceki ayın sonu: =SERİAY(A2;-1)\n✅ Ayın ilk günü: =SERİAY(A2;-1)+1\n✅ 15.01.2027 → 31.01.2027\nℹ️ Sonuç seri sayıdır. Hücreye Tarih biçimi ver, yoksa 46418 gibi bir sayı görürsün.\nℹ️ Başlangıç gerçek bir tarih olmalı, metin olmamalı.\nℹ️ Güncel tüm Excel sürümlerinde çalışır.\n\n📌 Kaydet, fatura takibi yapan arkadaşınla paylaş ve @mdegitim hesabını takip et.\n💬 Vadeni ay sonuna göre mi hesaplıyorsun? Yorumlara yaz.\n\n#excel #exceleğitimi #exceltüyoları #seriay #formül"
+}
