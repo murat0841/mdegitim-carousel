@@ -58,3 +58,5 @@ Yakın zamanda denenmemiş yönler: kömür grisi + kırmızı; koyu orman yeşi
 - 2026-12-29: KYUVARLA ile fiyatı 5'in katına yuvarlama (=KYUVARLA(A2;5), kuruş için 0,05, tam ortada sıfırdan uzağa yuvarlar 12,50→15, sayı ve kat işareti farklıysa #SAYI!; Excel 2007+)
 - 2026-12-30: 3B başvuru ile birden çok sayfayı tek formülde toplama (=TOPLA(Ocak:Mart!B2), boşluklu adda 'Ocak 26:Mart 26'!B2 tırnak, aralık dışına özet sayfası yoksa döngüsel başvuru, ORTALAMA/MAK/MİN çalışır ETOPLA çalışmaz; tüm sürümler)
 - 2026-12-31: YERİNEKOY ile telefon numarasından tire/boşluk temizleme (=YERİNEKOY(YERİNEKOY(A2;" ";"");"-";""), boş tırnak siler, sonuç metindir DEĞER ile sayıya, büyük/küçük harf duyarlı, 4. değer kaçıncı_metin; tüm sürümler)
+- 2027-01-01: SERİAY ile ayın son günü / vade tarihi (=SERİAY(A2;0) aynı ay sonu, 1 gelecek ay, -1 önceki ay sonu; ayın ilk günü =SERİAY(A2;-1)+1; sonuç seri sayı, Tarih biçimi gerekir; tüm güncel sürümler)
+- 2027-01-01 SERİAY: koyu mahun / yeşim yeşili / şampanya
